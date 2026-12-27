@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FOE — Calcul des bâtiments</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="card">
+      <h1>Calcul des coefficients</h1>
+      <p class="intro">Saisis le nom du bâtiment et la valeur de P1″.</p>
+      <form id="building-form">
+        <label for="building-name">Nom du bâtiment</label>
+        <input id="building-name" type="text" value="Phare" required />
+
+        <label for="p1-double-prime">Valeur de P1″</label>
+        <input id="p1-double-prime" type="number" value="484" min="0" step="any" required />
+
+        <button type="submit">Calculer</button>
+      </form>
+      <section class="result" aria-live="polite">
+        <h2>Résultat</h2>
+        <p id="result-values"></p>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
